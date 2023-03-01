@@ -3,6 +3,7 @@ Long Term Vision statement
 * If the customer wants Ice Cream, they can find Ice Cream near them.
 * Commission - based/subscription based business model
 * Get people to use the app with promotions and discounts
+* Streamline the process of getting Ice Cream trucks customers and getting people ice cream
 
 ***
 Key Questions:
