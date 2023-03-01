@@ -1,1 +1,5 @@
-Item 2
+Core Values
+
+Motivation
+
+Summary
