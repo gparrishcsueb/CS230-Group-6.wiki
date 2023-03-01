@@ -5,7 +5,8 @@ Long Term Vision statement
 * Get people to use the app with promotions and discounts
 
 ***
-
+Key Questions:
+* How can we work with the truck drivers and their customers
 
 External Opportunities
 
