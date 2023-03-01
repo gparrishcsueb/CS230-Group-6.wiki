@@ -6,12 +6,13 @@ Long Term Vision statement
 
 ***
 Key Questions:
-* How can we work with the truck drivers and their customers
+* How can we work with the truck drivers and their customers?
 
 External Opportunities
 
 Teams
 
 Strategy
+* Free trial for trucks to see how their business will do in certain areas
 
 Slogan
