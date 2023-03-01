@@ -4,6 +4,8 @@ Long Term Vision statement
 * Commission - based/subscription based business model
 * Get people to use the app with promotions and discounts
 
+***
+
 
 External Opportunities
 
