@@ -13,6 +13,12 @@ Key Questions:
 ***
 
 External Opportunities:
+* Partnership with Uber: If you can't find and Ice Cream truck that can come to you, book an Uber to your nearest Ice Cream truck.
+* Run promotions for new users (discounts/$ off first purchase)
+* Market with popular Ice Cream trucks to further their reach of customers.
+* Have social media influencers try out the service and make content around the service.
+* Partner with stationary ice cream shops to increase traffic.
+* Limited time promotions organized with the Ice Cream Trucks that want to opt in to our service. 
 
 ***
 
