@@ -1,7 +1,7 @@
-integrity
-Boldness
-Honesty
-Accountability
-Commitment to customers
-Passion
-Fun
+integrity:
+Boldness:
+Honesty:
+Accountability:
+Commitment to customers:
+Passion:
+Fun:
