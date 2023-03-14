@@ -25,13 +25,13 @@ External Opportunities:
 
 Teams
 
-Salvador Alvarez:
+Salvador Alvarez - Head of Business Plan (insert formal title here):
 
-Yonus Ansari:
+Yonus Ansari - Head of Experimentation and Priorities (OKRs) (insert formal title here):
 
-Leedah Mahzooz:
+Leedah Mahzooz - Head of Cultural Policy (insert formal title here):
 
-Gabriel Parrish:
+Gabriel Parrish - Head of Ethics Policy (insert formal title here):
 
 ***
 
