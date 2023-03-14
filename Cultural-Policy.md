@@ -15,6 +15,6 @@ Passion
 Fun
 
 # Motivation
-Have a positive working environment. We love to work as a team and get things done together. iScream is dedicated to getting people together and enjoy some ice cream with a friend or by yourself.
+Have a positive working environment. We love to work as a team and get things done together. iScream is dedicated to getting people together and enjoy some ice cream with a friend or by yourself. 
 
 # Summary
