@@ -1,11 +1,11 @@
 Core Values
-integrity:
-Boldness:
-Honesty:
-Accountability:
-Commitment to customers:
-Passion:
-Fun:
+Integrity
+Boldness
+Honesty
+Accountability
+Commitment to Customers
+Passion
+Fun
 Motivation
 
 Summary
