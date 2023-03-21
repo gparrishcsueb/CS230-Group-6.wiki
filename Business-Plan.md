@@ -39,6 +39,8 @@ Gabriel Parrish - Head of Ethics Policy (insert formal title here):
 Strategy:
 
 * Free trial for trucks to see how their business will do in certain areas
+* OKR: Establish network for data metrics collection for the vendors to sign up.(Base service)
+* OKR: Incentives for vendors to sign up.(roll out service in specific areas to gather information about how to run the business.)
 
 ***
 
