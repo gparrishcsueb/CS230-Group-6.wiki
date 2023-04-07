@@ -1,18 +1,8 @@
 # Core Values
 
-Integrity
+We aim to provide our customers with the necessary information and tips to choose their favorite ice cream flavors. Apart from being able to provide our clients with the necessary details, we also believe that they should be able to have full access to the selection process.
+Through our app, we would be able to provide our customers with the necessary information and tips to choose their favorite ice cream flavors. In addition to being able to provide our customers with the necessary details, we would also be able to give them the opportunity to have full access to the selection process. This app will allow them to select their favorite ice cream flavors based on their personal preferences and the available ingredients.
 
-Boldness
-
-Honesty
-
-Accountability
-
-Commitment to Customers
-
-Passion
-
-Fun
 
 ***
 
@@ -22,8 +12,11 @@ Have a positive working environment. We love to work as a team and get things do
 ***
 
 # Summary
-* Transparency
-* Safety
-* Innovative
+think freely
+open and unlimited options
+divergent thinking
+
+
+
  
 ***
