@@ -12,9 +12,9 @@ Have a positive working environment. We love to work as a team and get things do
 ***
 
 # Summary
-think freely
-open and unlimited options
-divergent thinking
+* think freely
+* open and unlimited options
+* divergent thinking
 
 
 
