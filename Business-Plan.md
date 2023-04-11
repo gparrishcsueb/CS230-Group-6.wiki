@@ -43,6 +43,7 @@ Strategy:
 * OKR: Incentives for vendors to sign up.(roll out service in specific areas to gather information about how to run the business.)
 
 Objective 1: Get more Ice Cream truck vendors to sign up to our service.
+
 Key Result: Increase number of vendors from 10 to 50.
 ***
 
