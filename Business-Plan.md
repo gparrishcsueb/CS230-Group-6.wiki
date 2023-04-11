@@ -42,14 +42,17 @@ Strategy:
 * OKR: Establish network for data metrics collection for the vendors to sign up.(Base service)
 * OKR: Incentives for vendors to sign up.(roll out service in specific areas to gather information about how to run the business.)
 
-Objective 1: Build a user base in initial states (California/New York).
+Objective: Build a user base in initial states (California/New York).
 
-Key Result 1: Develop a user base that can provide feedback on features and app usability.
+* Key Result 1: Develop a user base that can provide feedback on features and app usability.
+* Key Result 2: Increase the number of daily users from x to x within the next quarter.
+* Key Result 3: Improve average user rating of the app from 3 to 4.5 stars.
 
+Objective: Get more Ice Cream truck vendors to sign up to our service.
 
-Objective 2: Get more Ice Cream truck vendors to sign up to our service.
-
-Key Result: Increase number of vendors from 10 to 50.
+* Key Result 1: Bring in at least 50 ice cream trucks to our platform within the next three months
+* Key Result 2: Improve our user interface for vendors by providing an in-app dashboard that shows sales in real time along with inventory within the next six months
+* Key Result 3: Promote the benefits of using our app to vendors and incentivize them by offering commission discounts. 
 ***
 
 Slogan: 
