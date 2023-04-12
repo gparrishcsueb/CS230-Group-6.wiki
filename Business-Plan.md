@@ -1,4 +1,4 @@
-Long Term Vision statement
+# Long Term Vision statement
 * Get Ice Cream to everyone
 * If the customer wants Ice Cream, they can find Ice Cream near them.
 * Commission - based/subscription based business model
@@ -6,13 +6,13 @@ Long Term Vision statement
 * Streamline the process of getting Ice Cream trucks customers and getting people ice cream
 
 ***
-Key Questions:
+# Key Questions:
 
 * How can we work with the truck drivers and their customers?
 
 ***
 
-External Opportunities:
+# External Opportunities:
 * Partnership with Uber: If you can't find and Ice Cream truck that can come to you, book an Uber to your nearest Ice Cream truck.
 * Run promotions for new users (discounts/$ off first purchase)
 * Market with popular Ice Cream trucks to further their reach of customers.
@@ -23,7 +23,7 @@ External Opportunities:
 ***
 
 
-Teams
+# Teams
 
 Salvador Alvarez - Head of Business Plan (insert formal title here):
 
@@ -36,7 +36,7 @@ Gabriel Parrish - Head of Ethics Policy (insert formal title here):
 ***
 
 
-Strategy:
+# Strategy:
 * Develop a beta to build our network of vendors and experiment with features for vendors and users. 
 * Free trial for trucks to see how their business will do in certain areas
 * OKR: Establish network for data metrics collection for the vendors to sign up.(Base service)
@@ -62,7 +62,7 @@ Objective: Increase user retention and engagement with the iScream app
 * Key Result 3: 
 ***
 
-Slogan: 
+# Slogan: 
 We all scream for iScream
 
 ***
