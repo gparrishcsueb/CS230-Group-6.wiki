@@ -59,7 +59,7 @@ Objective: Get more Ice Cream truck vendors to sign up to our service.
 Objective: Increase user retention and engagement with the iScream app
 * Key Result 1: Achieve a 60% retention rate of users that make their first order within the first month of using our app by offering personalized recommendations and discounts based on previous orders.
 * Key Result 2: Increase the number of repeat orders per user by X% by implementing a loyalty program that rewards users for repeat orders 
-* Key Result 3: 
+* Key Result 3: Increase user engagement with the app by incorporating elements of a game to make the user experience more engaging and fun.  
 ***
 
 # Slogan: 
