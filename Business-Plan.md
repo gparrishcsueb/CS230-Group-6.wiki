@@ -26,9 +26,8 @@
 # Teams
 
 Salvador Alvarez: 
-Salvador is a student at Cal State East Bay with a major in Computer Science. It is currently his 4th year at East Bay. Salvador serves as the Chief Operating Officer of the company, iScream. His job is to make sure the company is exploring any available business opportunities that could grow our company in the right direction. 
 
-Salvador is 
+Salvador is a student at Cal State East Bay with a major in Computer Science. It is currently his 4th year at East Bay. Salvador serves as the Chief Operating Officer of the company, iScream. His job is to make sure the company is exploring any available business opportunities that could grow our company in the right direction. 
 
 Yonus Ansari:
 
