@@ -25,13 +25,15 @@
 
 # Teams
 
-Salvador Alvarez - Head of Business Plan (insert formal title here):
+Salvador Alvarez: Salvador is a student at Cal State East Bay with a major in Computer Science. It is currently his 4th year at East Bay. Salvador serves as the Chief Operating Officer of the company, iScream. His job is to make sure the company is exploring any available business opportunities that could grow our company in the right direction. 
 
-Yonus Ansari - Head of Experimentation and Priorities (OKRs) (insert formal title here):
+Salvador is 
 
-Leedah Mahzooz - Head of Cultural Policy (insert formal title here):
+Yonus Ansari:
 
-Gabriel Parrish - Head of Ethics Policy (insert formal title here):
+Leedah Mahzooz:
+
+Gabriel Parrish:
 
 ***
 
