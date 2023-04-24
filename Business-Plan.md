@@ -31,7 +31,7 @@ Salvador is a student at Cal State East Bay with a major in Computer Science. It
 
 Yonus Ansari:
 
-Leedah Mahzooz:
+Leedah Mahzooz is a first-year University student majoring in Computer Science at the Cal State University of East Bay. She is a transferred student from the Community College named Ohlone College with a major in Finance. She has experience in different levels of administration and office work as well as sales experience. Her strengths are detail-oriented, analytical thinking, honesty, and technology-oriented.
 
 Gabriel Parrish:
 
