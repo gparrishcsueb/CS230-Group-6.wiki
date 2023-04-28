@@ -14,12 +14,8 @@ Our goal as a company is to bring the joy of ice cream to those who want it. Thi
 ***
 
 # External Opportunities:
-* Partnership with Uber: If you can't find and Ice Cream truck that can come to you, book an Uber to your nearest Ice Cream truck.
-* Run promotions for new users (discounts/$ off first purchase)
-* Market with popular Ice Cream trucks to further their reach of customers.
-* Have social media influencers try out the service and make content around the service.
-* Partner with stationary ice cream shops to increase traffic.
-* Limited time promotions organized with the Ice Cream Trucks that want to opt in to our service. 
+
+Since our company shares some similarities with other companies, Yelp and DoorDash to name a few, we believe that having a partnership with these companies will be beneficial for all party's involved. We also believe using social media to promote our service will help bring in a wave of initial customers. In the future, we also hope to partner with more traditional "brick-and-mortar" establishments. Customers and vendors are important to us, so we plan to incorporate limited time products and events that are fun and engaging for both.
 
 ***
 
