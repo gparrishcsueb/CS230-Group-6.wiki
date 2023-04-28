@@ -27,7 +27,7 @@ Our goal as a company is to bring the joy of ice cream to those who want it. Thi
 # Teams
 
 Salvador Alvarez: 
-![image](https://user-images.githubusercontent.com/98060042/235024601-af40562b-1b0a-48eb-9085-500fdbaf75ad.png)
+![image](https://user-images.githubusercontent.com/98060042/235024601-af40562b-1b0a-48eb-9085-500fdbaf75ad.png | width=100)
 
 
 Salvador is a student at Cal State East Bay with a major in Computer Science. It is currently his 4th year at East Bay. Salvador serves as the COO of the company, iScream. His job is to make sure the company is exploring any available business opportunities that could grow our company in the right direction. With his friendly attitude, he has fostered good relationships with other successful companies to bring in sponsors and new investors into this company. Salvador's strengths include thinking outside-the-box, persistency, and being a perfectionist. 
