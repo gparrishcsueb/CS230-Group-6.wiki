@@ -42,7 +42,7 @@ Coding Dojo Bootcamp as a
 Junior Full Stack Web Developer.
 Upon completion of the
 Bootcamp, Yonus enrolled in
-college ton complete a bachelor’s degree in computer science. He is
+college to complete a bachelor’s degree in computer science. He is
 currently a senior at California
 State University East Bay. He has
 experience with frameworks in
