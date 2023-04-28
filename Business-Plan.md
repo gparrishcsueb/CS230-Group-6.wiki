@@ -6,6 +6,7 @@ Our goal as a company is to bring the joy of ice cream to those who want it. Thi
 # Key Questions:
 
 * How can we work with the truck drivers and their customers?
+*
 
 ***
 
