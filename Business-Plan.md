@@ -26,9 +26,13 @@ Our goal as a company is to bring the joy of ice cream to those who want it. Thi
 
 # Teams
 
-Salvador Alvarez: 
+COO
+                                                         
+Salvador Alvarez
 
-![image](https://gyazo.com/a34af2591c9ebde9c74a7bf0cf8d5c74.png | width=100)
+<img src="https://user-images.githubusercontent.com/98060042/235028343-705bbb5c-e91f-4ee8-a34f-9eeeff28bb74.png" width="550" height="800">
+
+
 
 
 Salvador is a student at Cal State East Bay with a major in Computer Science. It is currently his 4th year at East Bay. Salvador serves as the COO of the company, iScream. His job is to make sure the company is exploring any available business opportunities that could grow our company in the right direction. With his friendly attitude, he has fostered good relationships with other successful companies to bring in sponsors and new investors into this company. Salvador's strengths include thinking outside-the-box, persistency, and being a perfectionist. 
@@ -45,10 +49,11 @@ Gabriel Parrish:
 # Strategy:
 * Develop a beta to build our network of vendors and experiment with features for vendors and users. 
 * Free trial for trucks to see how their business will do in certain areas
-* OKR: Establish network for data metrics collection for the vendors to sign up.(Base service)
-* OKR: Incentives for vendors to sign up.(roll out service in specific areas to gather information about how to run the business.)
 * QR codes to allow users to download our app instead of having to search for it.
 * Something that hooks people to the app (rewards program)
+
+
+## OKR's (Objective and Key Results)
 
 Objective: Build a user base in initial states (California/New York).
 
