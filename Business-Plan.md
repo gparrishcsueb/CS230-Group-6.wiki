@@ -27,6 +27,7 @@ Our goal as a company is to bring the joy of ice cream to those who want it. Thi
 # Teams
 
 Salvador Alvarez: 
+
 ![image](https://gyazo.com/a34af2591c9ebde9c74a7bf0cf8d5c74.png | width=100)
 
 
