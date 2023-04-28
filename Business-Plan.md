@@ -33,7 +33,25 @@ Salvador Alvarez
 
 Salvador is a student at Cal State East Bay with a major in Computer Science. It is currently his 4th year at East Bay. Salvador serves as the COO of the company, iScream. His job is to make sure the company is exploring any available business opportunities that could grow our company in the right direction. With his friendly attitude, he has fostered good relationships with other successful companies to bring in sponsors and new investors into this company. Salvador's strengths include thinking outside-the-box, persistency, and being a perfectionist. 
 
-Yonus Ansari:
+Yonus is certified through the
+Coding Dojo Bootcamp as a
+Junior Full Stack Web Developer.
+Upon completion of the
+Bootcamp, Yonus enrolled in
+college ton complete a bachelor’s degree in computer science. He is
+currently a senior at California
+State University East Bay. He has
+experience with frameworks in
+Python and JavaScript, as well as
+robust iOS apps written in swift.
+Yonus is an achiever oriented
+towards results, progress, and efficiency. He is very transparent while
+also persistent towards open communications as he believes
+communication is a key to success in any industry. Yonus has been
+described by others as pragmatic, a leader, and very passionate about
+critical thinking with attention to detail. His core goal in life is being
+able to contribute something valuable to society and to be in a
+continuous learning process in becoming a better developer.
 
 Leedah Mahzooz is a first-year University student majoring in Computer Science at the Cal State University of East Bay. She is a transferred student from the Community College named Ohlone College with a major in Finance. She has experience in different levels of administration and office work as well as sales experience. Her strengths are detail-oriented, analytical thinking, honesty, and technology-oriented.
 
