@@ -35,7 +35,7 @@ Salvador is a student at Cal State East Bay with a major in Computer Science. It
 
 Yonus Ansari
 
-
+<img src="https://github.com/gparrishcsueb/CS230-Group-6/blob/main/IMG_0967%202.jpg" width="550" height="800">
 
 Yonus is certified through the
 Coding Dojo Bootcamp as a
