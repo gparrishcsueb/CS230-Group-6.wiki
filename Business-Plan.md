@@ -1,9 +1,6 @@
 # Long Term Vision statement
-* Get Ice Cream to everyone
-* If the customer wants Ice Cream, they can find Ice Cream near them.
-* Commission - based/subscription based business model
-* Get people to use the app with promotions and discounts
-* Streamline the process of getting Ice Cream trucks customers and getting people ice cream
+
+Our goal as a company is to bring the joy of ice cream to those who want it. This goal started with 4 friends one summer afternoon when they were in desperate need of some ice cream and one of them said, "Wouldn't it be awesome if we could find the nearest ice cream truck?" and this question snowballed into the company we are now. When we started the company, we had a couple of goals in mind: * Get Ice Cream to everyone *Become the most used food locator app in the country * Make it easier for people to buy their ice cream.
 
 ***
 # Key Questions:
