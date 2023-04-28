@@ -33,6 +33,10 @@ Salvador Alvarez
 
 Salvador is a student at Cal State East Bay with a major in Computer Science. It is currently his 4th year at East Bay. Salvador serves as the COO of the company, iScream. His job is to make sure the company is exploring any available business opportunities that could grow our company in the right direction. With his friendly attitude, he has fostered good relationships with other successful companies to bring in sponsors and new investors into this company. Salvador's strengths include thinking outside-the-box, persistency, and being a perfectionist. 
 
+Yonus Ansari
+
+![](/Users/yonusansari/Downloads/IMG_0967 2.jpg)
+
 Yonus is certified through the
 Coding Dojo Bootcamp as a
 Junior Full Stack Web Developer.
