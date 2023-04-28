@@ -1,12 +1,15 @@
 # Long Term Vision statement
 
-Our goal as a company is to bring the joy of ice cream to those who want it. This goal started with 4 friends one summer afternoon when they were in desperate need of some ice cream and one of them said, "Wouldn't it be awesome if we could find the nearest ice cream truck?" and this question snowballed into the company we are now. When we started the company, we had a couple of goals in mind: * Get Ice Cream to everyone *Become the most used food locator app in the country * Make it easier for people to buy their ice cream.
+Our goal as a company is to bring the joy of ice cream to those who want it. This goal started with 4 friends one summer afternoon when they were in desperate need of some ice cream and one of them said, "Wouldn't it be awesome if we could find the nearest ice cream truck?" and this question snowballed into the company we are now. When we started the company, we had a couple of goals in mind: 
+* Get Ice Cream to everyone 
+* Become the most used food locator app in the country 
+* Make it easier for people to buy their ice cream.
 
 ***
 # Key Questions:
 
 * How can we work with the truck drivers and their customers?
-*
+* 
 
 ***
 
@@ -24,8 +27,8 @@ Our goal as a company is to bring the joy of ice cream to those who want it. Thi
 # Teams
 
 Salvador Alvarez: 
-
-Salvador is a student at Cal State East Bay with a major in Computer Science. It is currently his 4th year at East Bay. Salvador serves as the Chief Operating Officer of the company, iScream. His job is to make sure the company is exploring any available business opportunities that could grow our company in the right direction. 
+![](https://drive.google.com/file/d/1RqeBhfbbwk-MxDgnN0NqC_N6WdqXxeIH/view)
+Salvador is a student at Cal State East Bay with a major in Computer Science. It is currently his 4th year at East Bay. Salvador serves as the COO of the company, iScream. His job is to make sure the company is exploring any available business opportunities that could grow our company in the right direction. With his friendly attitude, he has fostered good relationships with other successful companies to bring in sponsors and new investors into this company. Salvador's strengths include thinking outside-the-box, persistency, and being a perfectionist. 
 
 Yonus Ansari:
 
