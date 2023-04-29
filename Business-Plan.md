@@ -1,3 +1,5 @@
+# Company Name: iScream
+
 # Long Term Vision statement
 
 Our goal as a company is to bring the joy of ice cream to those who want it. This goal started with 4 friends one summer afternoon when they were in desperate need of some ice cream and one of them said, "Wouldn't it be awesome if we could find the nearest ice cream truck?" and this question snowballed into the company we are now. When we started the company, we had a couple of goals in mind: 
@@ -92,7 +94,6 @@ Objective: Increase user retention and engagement with the iScream app
 * Key Result 3: Increase user engagement with the app by incorporating elements of a game to make the user experience more engaging and fun.  
 ***
 
-# Slogan: 
-We all scream for iScream
+# Slogan: We all scream for iScream
 
 ***
