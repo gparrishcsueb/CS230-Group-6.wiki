@@ -59,7 +59,7 @@ continuous learning process in becoming a better developer.
 
 Leedah Mahzooz is a first-year University student majoring in Computer Science at the Cal State University of East Bay. She is a transferred student from the Community College named Ohlone College with a major in Finance. She has experience in different levels of administration and office work as well as sales experience. Her strengths are detail-oriented, analytical thinking, honesty, and technology-oriented.
 
-Gabriel Parrish is a fourth-year student at California State University East Bay majoring in Computer Science. His interest in programming and software development goes back all the way to late middle school and has been intensely fascinated by the subject ever since. Not a single day goes by without him imagining how every single piece of technology he interacts with is built. When faced with a new tool he must learn to use, Gabriel is excited to discover all the possibilities with his newfound knowledge and better understanding of everything he's studied previously.
+Gabriel Parrish is a fourth-year student at California State University East Bay majoring in Computer Science. His interest in programming and software development goes back all the way to late middle school and has been intensely fascinated by the subject ever since. Not a single day goes by without him imagining how every single piece of technology he interacts with is built. When faced with a new tool he must learn to use, Gabriel is excited to discover all the possibilities with his newfound knowledge and better understanding of everything he's studied previously. His strengths include his ability to learn new things quickly and implement them as soon as possible.
 
 ***
 
